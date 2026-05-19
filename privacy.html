@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Gizlilik Politikası — Kader Haritası</title>
+  <meta name="description" content="Kader Haritası uygulaması gizlilik politikası" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg-primary: #0A0118;
+      --bg-secondary: #13042C;
+      --bg-tertiary: #1C0840;
+      --gold: #D4AF37;
+      --gold-light: #F4D880;
+      --text-primary: #FFFFFF;
+      --text-secondary: #E8DCFA;
+      --text-tertiary: #A899C7;
+      --text-muted: #6E5F8F;
+      --border: rgba(212, 175, 55, 0.18);
+      --border-strong: rgba(212, 175, 55, 0.4);
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-secondary);
+      line-height: 1.7;
+      min-height: 100vh;
+      background-image:
+        radial-gradient(ellipse at top, rgba(212, 175, 55, 0.08) 0%, transparent 50%),
+        linear-gradient(180deg, #0A0118 0%, #13042C 50%, #0A0118 100%);
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+      color: var(--gold-light);
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .brand-row::before {
+      content: '✦';
+      font-size: 20px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .updated {
+      color: var(--text-muted);
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 32px 0;
+    }
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 36px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      color: var(--gold-light);
+      font-size: 14px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin: 24px 0 8px;
+    }
+    p { margin-bottom: 16px; color: var(--text-secondary); }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    li { margin-bottom: 8px; color: var(--text-secondary); }
+    strong { color: var(--text-primary); font-weight: 600; }
+    a { color: var(--gold-light); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+    a:hover { color: var(--gold); }
+    .highlight-card {
+      background: rgba(212, 175, 55, 0.06);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+    .highlight-card p { margin-bottom: 0; color: var(--text-primary); }
+    .contact-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 32px;
+      text-align: center;
+    }
+    .contact-box p { margin-bottom: 4px; }
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 12px;
+      margin-top: 64px;
+      letter-spacing: 1px;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 32px 20px 60px; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand-row">Kader Haritası</div>
+    <h1>Gizlilik Politikası</h1>
+    <div class="updated">Son güncelleme: 19 Mayıs 2026</div>
+
+    <div class="divider"></div>
+
+    <div class="highlight-card">
+      <p><strong>Kısa özet:</strong> Kader Haritası bütün verilerinizi yalnızca cihazınızda saklar. Sunucularımıza, üçüncü taraflara veya başka kullanıcılara hiçbir veriniz iletilmez. Reklam göstermiyor, analiz aracı kullanmıyoruz.</p>
+    </div>
+
+    <h2>1. Topladığımız Bilgiler</h2>
+    <p>Uygulamayı kullanırken aşağıdaki bilgiler <strong>sadece cihazınızda</strong> saklanır:</p>
+    <ul>
+      <li><strong>Profil bilgileri:</strong> İsminiz ve doğum tarihiniz (Doğum Haritası oluştururken siz girersiniz)</li>
+      <li><strong>Doğum haritası kayıtları:</strong> Oluşturduğunuz haritaların listesi</li>
+      <li><strong>Tarot açılım geçmişi:</strong> Yaptığınız okumalar (en fazla son 100 tanesi)</li>
+      <li><strong>Uygulama tercihleri:</strong> Bildirim ayarları, haptik geri bildirim tercihi, dil seçimi gibi</li>
+      <li><strong>Günlük kart kaydı:</strong> O güne ait çekilen tarot kartı</li>
+    </ul>
+
+    <h3>İzin İstediğimiz Şeyler</h3>
+    <ul>
+      <li><strong>Bildirim izni:</strong> Sadece günlük kart hatırlatması açıksa istenir. Reddedebilirsiniz, uygulama yine çalışır.</li>
+    </ul>
+
+    <h2>2. Bilgilerinizi Nasıl Kullanıyoruz</h2>
+    <p>Topladığımız bilgiler yalnızca uygulamayı size kişiselleştirilmiş sunmak için kullanılır:</p>
+    <ul>
+      <li>Doğum tarihiniz, burç hesabı ve günlük burç yorumu sunmak için</li>
+      <li>İsminiz, karşılama mesajları için ("İyi akşamlar, [İsim]")</li>
+      <li>Geçmiş kayıtlarınız, ihtiyaç duyduğunuzda geri dönmenizi sağlar</li>
+    </ul>
+
+    <h2>3. Bilgilerinizi Paylaşmıyoruz</h2>
+    <p><strong>Hiçbir verinizi üçüncü taraflara aktarmıyoruz.</strong> Çünkü verileriniz hiç bizim sunucumuza ulaşmıyor — sadece sizin cihazınızda kalıyor (iOS AsyncStorage).</p>
+    <ul>
+      <li>Reklam ağı yok</li>
+      <li>Analitik araç yok</li>
+      <li>Üçüncü taraf SDK yok (haritalar, sosyal medya entegrasyonları vb.)</li>
+      <li>Bulut yedekleme yok (iCloud dahil)</li>
+    </ul>
+
+    <h2>4. Veri Saklama ve Silme</h2>
+    <p>Tüm verileriniz cihazınızdaki uygulama deposunda saklanır. Verileri silmek için iki yol vardır:</p>
+    <ul>
+      <li><strong>Ayarlar > Geçmişi Temizle:</strong> Uygulama içindeki tüm geçmişi siler.</li>
+      <li><strong>Uygulamayı silmek:</strong> iPhone'unuzdan uygulamayı kaldırdığınızda tüm verileriniz de silinir.</li>
+    </ul>
+
+    <h2>5. Çocukların Gizliliği</h2>
+    <p>Kader Haritası 13 yaş altındaki çocuklar için tasarlanmamıştır. Bilerek çocuk verisi toplamayız. 13 yaş altındaki birinin uygulamayı kullandığını öğrenirsek, ebeveynler veya yasal vasiler bizimle iletişime geçebilir.</p>
+
+    <h2>6. Güvenlik</h2>
+    <p>Veriler yalnızca cihazınızda saklandığı için, cihazınızın güvenliği aynı zamanda verilerinizin güvenliğidir. iPhone'unuzu ekran kilidiyle koruyarak verilerinizi de korumuş olursunuz.</p>
+
+    <h2>7. Hizmet Hakkında Bilgi</h2>
+    <p>Kader Haritası, eğlence ve farkındalık amaçlı bir uygulamadır. Tarot ve astroloji bilimsel olarak kanıtlanmış araçlar değildir. Uygulama içeriği tıbbi, finansal veya hukuki tavsiye yerine geçmez.</p>
+
+    <h2>8. Bu Politikadaki Değişiklikler</h2>
+    <p>Gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişikliklerde uygulama içinden bilgilendiririz. Güncel sürüm her zaman bu sayfada olacaktır.</p>
+
+    <h2>9. İletişim</h2>
+    <p>Gizlilik politikasıyla ilgili sorunuz veya endişeniz varsa bize ulaşın:</p>
+
+    <div class="contact-box">
+      <p style="color: var(--gold-light); letter-spacing: 1px; font-size: 12px;">İLETİŞİM</p>
+      <p style="font-size: 18px; color: var(--text-primary); margin-top: 8px;">
+        <a href="mailto:burakerolonline@gmail.com">burakerolonline@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="divider"></div>
+    <div class="footer">
+      © 2026 Kader Haritası · Tüm hakları saklıdır
+    </div>
+  </div>
+</body>
+</html>
